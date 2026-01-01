@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محفظتي 2026 | جذاذات المستوى الرابع ابتدائي</title>
+    <!-- الخطوط والأيقونات -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #27ae60;
+            --primary-blue: #3498db;
+            --orange-game: #e67e22;
+            --dark-blue: #2c3e50;
+            --white: #ffffff;
+            --bg-light: #f1f4f9;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Tajawal', sans-serif; background: var(--bg-light); color: var(--dark-blue); scroll-behavior: smooth; }
+
+        /* --- الهيدر --- */
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--primary-green); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav a { text-decoration: none; color: var(--dark-blue); font-weight: 700; font-size: 0.95rem; }
+        nav a:hover { color: var(--primary-green); }
+
+        /* --- قسم الترحيب --- */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, #1a252f 100%);
+            color: white; padding: 100px 5% 120px; text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 15px; }
+        .hero p { font-size: 1.3rem; opacity: 0.9; max-width: 800px; margin: 0 auto; }
+
+        /* --- الحاويات --- */
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 2.2rem; color: var(--dark-blue); margin-bottom: 15px; position: relative; padding-bottom: 15px; }
+        .section-header h2::after { content: ''; width: 70px; height: 4px; background: var(--primary-green); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+
+        /* --- فضاء التلاميذ --- */
+        .grid-students { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .card-student { background: white; padding: 40px 20px; border-radius: 25px; text-align: center; transition: var(--transition); border: 1px solid #eee; }
+        .card-student:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .card-student i { font-size: 3.5rem; margin-bottom: 20px; }
+        .primary i { color: #f1c40f; } .prep i { color: #3498db; } .sec i { color: #e67e22; } .univ i { color: #9b59b6; }
+        .btn-entry { display: inline-block; margin-top: 15px; padding: 8px 25px; border-radius: 50px; background: #f8f9fa; text-decoration: none; color: #555; font-weight: bold; }
+
+        /* --- ركن الأستاذ المهني --- */
+        .teacher-section { background: #fff; padding: 80px 0; }
+        .grid-teacher { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .tool-card { background: var(--bg-light); padding: 30px 20px; border-radius: 20px; text-align: center; transition: 0.3s; border-bottom: 5px solid var(--primary-green); }
+        .tool-card:hover { background: var(--primary-green); color: white; transform: translateY(-5px); }
+        .tool-card i { font-size: 2.5rem; color: var(--primary-green); margin-bottom: 15px; }
+        .tool-card:hover i { color: white; }
+        .tool-card h4 { margin-bottom: 15px; font-size: 1.1rem; }
+        .btn-tool { font-size: 0.9rem; font-weight: bold; text-decoration: none; color: var(--primary-green); border: 1px solid var(--primary-green); padding: 5px 15px; border-radius: 20px; transition: 0.3s; }
+        .tool-card:hover .btn-tool { color: white; border-color: white; }
+
+        /* --- قسم الجذاذات (1-6 ابتدائي) --- */
+        .joudadat-primary { background: #f0f4f8; padding: 80px 0; }
+        .levels-joudadat { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .level-box { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .level-title { padding: 15px; text-align: center; font-weight: 800; color: white; font-size: 1.2rem; }
+        .bg-green { background: #27ae60; } .bg-blue { background: #2980b9; } .bg-purple { background: #8e44ad; }
+        .sub-list { list-style: none; padding: 20px; }
+        .sub-list li { padding: 12px; border-bottom: 1px solid #eee; display: flex; align-items: center; gap: 10px; }
+        .sub-list li:last-child { border-bottom: none; }
+        .sub-list a { text-decoration: none; color: #333; font-weight: 500; transition: 0.2s; }
+        .sub-list a:hover { color: var(--primary-green); padding-right: 5px; }
+        .sub-list i { color: #e74c3c; }
+
+        /* --- قسم الألعاب التفاعلية --- */
+        .game-section { padding: 80px 0; background: #fff; text-align: center; }
+        .game-card { 
+            max-width: 700px; margin: 0 auto; background: #fffcf5; border: 3px dashed var(--orange-game); border-radius: 35px; padding: 40px 20px;
+        }
+        .author { background: var(--dark-blue); color: white; padding: 5px 20px; border-radius: 50px; font-size: 0.9rem; display: inline-block; margin-bottom: 20px; }
+        .btn-play { display: inline-block; background: var(--orange-game); color: white; padding: 15px 45px; border-radius: 50px; text-decoration: none; font-weight: 800; }
+
+        /* الفوتر */
+        footer { background: var(--dark-blue); color: white; padding: 40px 5%; text-align: center; }
+        .copy { opacity: 0.6; font-size: 0.9rem; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">🎒 محفظتي 2026</a>
+    <nav>
+        <ul>
+            <li><a href="#students">فضاء التلاميذ</a></li>
+            <li><a href="#teachers">ركن الأستاذ</a></li>
+            <li><a href="#joudadat">الجذاذات</a></li>
+            <li><a href="#interactive-games">الألعاب التفاعلية</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>محفظتي الرقمية 2026</h1>
+    <p>بوابتكم التربوية المتكاملة لخدمة التلميذ والأستاذ العربي</p>
+</section>
+
+<!-- فضاء التلاميذ -->
+<div class="container" id="students">
+    <div class="section-header"><h2>فضاء التلاميذ</h2></div>
+    <div class="grid-students">
+        <div class="card-student primary"><i class="fas fa-child"></i><h3>الابتدائي</h3><a href="#joudadat" class="btn-entry">تصفح</a></div>
+        <div class="card-student prep"><i class="fas fa-user-graduate"></i><h3>الإعدادي</h3><a href="#" class="btn-entry">تصفح</a></div>
+        <div class="card-student sec"><i class="fas fa-microscope"></i><h3>الثانوي</h3><a href="#" class="btn-entry">تصفح</a></div>
+        <div class="card-student univ"><i class="fas fa-graduation-cap"></i><h3>الجامعي</h3><a href="#" class="btn-entry">تصفح</a></div>
+    </div>
+</div>
+
+<!-- ركن الأستاذ -->
+<section class="teacher-section" id="teachers">
+    <div class="container">
+        <div class="section-header"><h2>الركن المهني للأستاذ</h2></div>
+        <div class="grid-teacher">
+            <div class="tool-card"><i class="fas fa-file-pdf"></i><h4>الجذاذات</h4><a href="#joudadat" class="btn-tool">عرض</a></div>
+            <div class="tool-card"><i class="fas fa-user-tie"></i><h4>مباراة التعليم</h4><a href="#" class="btn-tool">التفاصيل</a></div>
+            <div class="tool-card"><i class="fas fa-map-marked-alt"></i><h4>الحركة الانتقالية</h4><a href="#" class="btn-tool">متابعة</a></div>
+            <div class="tool-card"><i class="fas fa-clock"></i><h4>استعمال الزمن</h4><a href="#" class="btn-tool">نماذج</a></div>
+            <div class="tool-card"><i class="fas fa-calendar-check"></i><h4>التوزيع السنوي</h4><a href="#" class="btn-tool">تحميل</a></div>
+            <div class="tool-card"><i class="fas fa-clipboard-list"></i><h4>التقويم التشخيصي</h4><a href="#" class="btn-tool">روائز</a></div>
+            <div class="tool-card"><i class="fas fa-bullhorn"></i><h4>مستجدات الأستاذ</h4><a href="#" class="btn-tool">آخر الأخبار</a></div>
+            <div class="tool-card"><i class="fas fa-medal"></i><h4>الامتحان المهني</h4><a href="#" class="btn-tool">الاستعداد</a></div>
+        </div>
+    </div>
+</section>
+
+<!-- قسم الجذاذات التفصيلي -->
+<section class="joudadat-primary" id="joudadat">
+    <div class="container">
+        <div class="section-header">
+            <h2>جذاذات التعليم الابتدائي</h2>
+            <p>بنك الجذاذات المنظم لموسم 2025-2026</p>
+        </div>
+        <div class="levels-joudadat">
+            <!-- المستوى 1 -->
+            <div class="level-box">
+                <div class="level-title bg-green">المستوى الأول ابتدائي</div>
+                <ul class="sub-list">
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة العربية</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الرياضيات</a></li>
+                </ul>
+            </div>
+            <!-- المستوى 2 -->
+            <div class="level-box">
+                <div class="level-title bg-green">المستوى الثاني ابتدائي</div>
+                <ul class="sub-list">
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة العربية</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة الفرنسية</a></li>
+                </ul>
+            </div>
+            <!-- المستوى 3 -->
+            <div class="level-box">
+                <div class="level-title bg-blue">المستوى الثالث ابتدائي</div>
+                <ul class="sub-list">
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة العربية</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الرياضيات</a></li>
+                </ul>
+            </div>
+            <!-- المستوى 4 المحدث -->
+            <div class="level-box" style="border: 2px solid var(--primary-blue);">
+                <div class="level-title bg-blue">المستوى الرابع ابتدائي</div>
+                <ul class="sub-list">
+                    <!-- الرابط الذي قدمته مدمج هنا -->
+                    <li><i class="fas fa-link" style="color: var(--primary-blue);"></i><a href="https://moutamadris.ma/%D8%AC%D8%B0%D8%A7%D8%B0%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A/" target="_blank" style="font-weight: bold; color: var(--primary-blue);">جذاذات اللغة العربية 2025-2026</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الاجتماعيات</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الفرنسية</a></li>
+                </ul>
+            </div>
+            <!-- المستوى 5 -->
+            <div class="level-box">
+                <div class="level-title bg-purple">المستوى الخامس ابتدائي</div>
+                <ul class="sub-list">
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة العربية</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الرياضيات</a></li>
+                </ul>
+            </div>
+            <!-- المستوى 6 -->
+            <div class="level-box">
+                <div class="level-title bg-purple">المستوى السادس ابتدائي</div>
+                <ul class="sub-list">
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات اللغة العربية</a></li>
+                    <li><i class="fas fa-file-pdf"></i><a href="#">جذاذات الامتحان الموحد</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- قسم الألعاب التفاعلية -->
+<section class="game-section" id="interactive-games">
+    <div class="container">
+        <div class="section-header"><h2 style="color: var(--orange-game);">الألعاب التفاعلية</h2></div>
+        <div class="game-card">
+            <i class="fas fa-gem" style="font-size: 3rem; color: var(--orange-game); margin-bottom: 20px;"></i>
+            <h3>لعبة جزيرة الكنز</h3>
+            <div class="author">إنجاز الأستاذ: ياسين بن احميدة</div>
+            <p style="margin-bottom: 20px; color: #666;">خض مغامرة البحث عن المعرفة في هذه اللعبة المشوقة.</p>
+            <a href="https://drive.google.com/file/d/1sSvTS27fjarrrTkrruZEuOmWA9cOqmzN/view?usp=sharing" target="_blank" class="btn-play">ابدأ اللعبة الآن</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 منصة محفظتي التعليمية</p>
+</footer>
+
+</body>
+</html>
